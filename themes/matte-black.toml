@@ -1,0 +1,23 @@
+# Matte Black from Omarchy by DHH, https://github.com/basecamp/omarchy (warmed by hand)
+name = "matte-black"
+
+[colors]
+background = "#121212"
+surface    = "#0d0d0d"
+foreground = "#c9c1b6"
+muted      = "#a39d94"
+dim        = "#4a4743"
+border     = "#2a2926"
+accent     = "#e68e0d"
+accent2    = "#d8b27a"
+selection  = "#2b2a28"
+good       = "#a9b665"
+warning    = "#f59e0b"
+critical   = "#d35f5f"
+
+[style]
+font_size   = 14
+border_dp   = 1
+corner_dp   = 0
+gap_dp      = 8
+shell       = "bottlecap"

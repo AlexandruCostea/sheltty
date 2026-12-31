@@ -1,0 +1,1 @@
+A terminal-style home screen: type to launch apps, with widgets and themes

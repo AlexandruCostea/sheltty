@@ -1,0 +1,6 @@
+First release.
+• Terminal-style home screen with a type-to-launch prompt
+• App shortcuts, app hiding and recent apps
+• Stats, list, folder and screen time widgets, plus widgets from other apps
+• Six dark themes
+• Configuration in sheltty.toml, with export and import

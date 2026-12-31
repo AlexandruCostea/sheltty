@@ -1,0 +1,28 @@
+Sheltty is a home app with the look of a terminal. Type a few letters to open an app, and put only the widgets you want on your home screen.
+
+Prompt
+• Search apps and enabled app shortcuts by typing. With nothing typed you see recent apps, then every app and command, and results take into account what you open.
+• Hold an app in the results for its shortcuts, app info, uninstall and hide.
+• Commands start with a colon, such as :theme, :widgets, :settings and :config.
+• Typing on a hardware keyboard goes straight to the prompt.
+
+Home screen
+• Status bar with network, time, date and battery.
+• System stats: Android version, kernel, uptime, battery, memory, storage, app count and theme.
+• Lists of items to tick off, as many separate lists as you like.
+• Folders of apps and shortcuts.
+• Screen time and unlock count, compared with the day before.
+• Widgets from your other apps, inside a matching frame.
+• One column on phones, more on wider screens.
+
+Make it yours
+• Six dark, warm themes.
+• The home screen is described in one text file, sheltty.toml, which you can view, export and import.
+• A pixel art hermit crab whose mood follows the phone.
+
+Privacy
+• No internet permission, no ads, no analytics and no account.
+• Usage access is optional and is asked for only by the screen time widget, to show which apps you open, for how long, and how often you unlock your phone. It stays on your phone.
+
+Sheltty is open source under the Apache-2.0 license:
+https://github.com/AlexandruCostea/sheltty

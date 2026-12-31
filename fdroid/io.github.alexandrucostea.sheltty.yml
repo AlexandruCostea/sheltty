@@ -1,0 +1,48 @@
+# Draft recipe for fdroiddata (metadata/io.github.alexandrucostea.sheltty.yml).
+# UNTESTED: it has not been run through `fdroid lint` or `fdroid build`.
+#
+# Structure follows fdroiddata's metadata/app.weave.yml (Debian rustup, cargo-ndk 4.1.2, Gradle
+# running cargo itself), and metadata/app.keyholm.yml for installing JDK 25.
+# Field reference: https://f-droid.org/en/docs/Build_Metadata_Reference/
+
+Categories:
+  - Launcher
+License: Apache-2.0
+AuthorName: Alexandru Costea
+SourceCode: https://github.com/AlexandruCostea/sheltty
+IssueTracker: https://github.com/AlexandruCostea/sheltty/issues
+
+AutoName: Sheltty
+
+RepoType: git
+Repo: https://github.com/AlexandruCostea/sheltty.git
+# Uncomment after the first signed release, with AllowedAPKSigningKeys below.
+# Binaries: https://github.com/AlexandruCostea/sheltty/releases/download/v%v/sheltty-%v.apk
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: v1.0.0
+    subdir: app
+    sudo:
+      - apt-get update
+      - apt-get install -y openjdk-25-jdk-headless rustup gcc libc-dev
+      - update-alternatives --auto java
+    gradle:
+      - yes
+    prebuild:
+      - sdkmanager "platforms;android-37.2" "build-tools;37.0.0"
+      # Keep the version and targets equal to rust/rust-toolchain.toml.
+      - rustup toolchain install 1.100.1 --profile minimal
+        --component rustfmt,clippy,llvm-tools-preview
+        --target aarch64-linux-android,x86_64-linux-android
+      - cargo +1.100.1 install cargo-ndk --version 4.1.2 --locked
+    ndk: 28.2.13676358
+
+# SHA-256 of the release signing certificate, lowercase, no colons.
+# AllowedAPKSigningKeys: <fingerprint>
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[\d.]+$
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1

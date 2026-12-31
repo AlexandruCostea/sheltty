@@ -1,0 +1,11 @@
+keystore.properties
+*.jks
+*.keystore
+local.properties
+.gradle/
+build/
+.kotlin/
+.idea/
+*.iml
+captures/
+rust/target/

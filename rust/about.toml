@@ -1,0 +1,14 @@
+# Settings for `make licenses`, which writes legal/licenses/rust.txt with cargo-about.
+# Only what ends up in the app: both Android targets, no build or dev dependencies.
+targets = ["aarch64-linux-android", "x86_64-linux-android"]
+ignore-build-dependencies = true
+ignore-dev-dependencies = true
+# Sheltty's own crates (publish = false).
+private = { ignore = true }
+# Only licenses really in use; cargo-about fails on any other.
+accepted = [
+    "Apache-2.0",
+    "MIT",
+    "MPL-2.0",
+    "Unicode-3.0",
+]

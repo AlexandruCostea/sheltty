@@ -1,0 +1,356 @@
+<resources>
+    <string name="app_name">Sheltty</string>
+    <string name="no_widgets">no widgets yet</string>
+    <string name="empty_home_hint">type %1$s to add one</string>
+    <string name="prompt_placeholder">apps or :command</string>
+    <string name="loading_stats">reading stats…</string>
+    <string name="theme_error_title">Could not load theme: %1$s</string>
+    <string name="config_error_line">sheltty.toml line %1$d: %2$s</string>
+    <string name="config_error_io">sheltty.toml: %1$s</string>
+    <string name="search_no_recents">no recent apps yet</string>
+    <string name="search_no_matches">no matches</string>
+    <string name="search_recent_header">recent</string>
+    <string name="search_all_header">all</string>
+    <string name="search_enter_hint">enter</string>
+    <string name="search_app_header">%1$s · shortcuts</string>
+    <string name="search_app_empty">no shortcuts for %1$s yet</string>
+    <string name="search_app_default_suffix" translatable="false">default</string>
+    <string name="search_app_other">other shortcuts…</string>
+    <string name="search_app_add">add shortcuts…</string>
+    <string name="click_or_hold_label">shortcuts and app actions</string>
+    <string name="shortcut_count" translatable="false">+%1$d</string>
+    <plurals name="shortcut_count_description">
+        <item quantity="one">%1$d shortcut, hold to see it</item>
+        <item quantity="other">%1$d shortcuts, hold to see them</item>
+    </plurals>
+    <plurals name="search_apps_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <plurals name="search_shortcuts_count">
+        <item quantity="one">%1$d shortcut</item>
+        <item quantity="other">%1$d shortcuts</item>
+    </plurals>
+    <plurals name="search_commands_count">
+        <item quantity="one">%1$d command</item>
+        <item quantity="other">%1$d commands</item>
+    </plurals>
+    <string name="shortcut_permission_warning">! set sheltty as the home app to see shortcuts</string>
+    <string name="shortcuts_title" translatable="false">:shortcuts</string>
+    <string name="shortcuts_subtitle">App shortcuts stay off until you enable them here.</string>
+    <string name="shortcuts_section_apps">app shortcuts · %1$d</string>
+    <string name="shortcuts_apps_none">none enabled · tap + app shortcut to add</string>
+    <string name="shortcuts_add_app_button">+ app shortcut</string>
+    <string name="shortcuts_app_picker_title" translatable="false">:shortcuts › app shortcut</string>
+    <string name="shortcuts_app_picker_subtitle">pick an app, then choose an action to enable</string>
+    <string name="shortcuts_app_search_hint">search apps</string>
+    <string name="shortcuts_app_picker_empty">no apps with shortcuts found</string>
+    <string name="shortcuts_app_picker_no_matches">no matching apps</string>
+    <string name="shortcuts_action_picker_title" translatable="false">:shortcuts › %1$s</string>
+    <string name="shortcuts_action_picker_subtitle">pick an action to enable in search and folders</string>
+    <string name="shortcuts_action_search_hint">filter actions</string>
+    <string name="shortcuts_action_enabled">✓ enabled</string>
+    <string name="shortcuts_action_create">› create</string>
+    <string name="shortcuts_action_picker_empty">no actions available</string>
+    <string name="shortcuts_picker_back">back</string>
+    <string name="menu_app_info">app info</string>
+    <string name="menu_uninstall">uninstall</string>
+    <string name="menu_hide">hide</string>
+    <string name="crab_title" translatable="false">:crab</string>
+    <string name="crab_subtitle">Lives in the stats block. Its mood follows the phone, and its shell follows the theme.</string>
+    <string name="crab_now_header">now · %1$s shell</string>
+    <string name="crab_moods_header">moods · first match wins</string>
+    <string name="crab_now_badge">now</string>
+    <string name="crab_extras_header">on top of any mood</string>
+    <string name="crab_description">Hermit crab in a %1$s, %2$s</string>
+    <string name="crab_description_barnacles">Hermit crab in a %1$s, %2$s, with barnacles</string>
+    <string name="shell_whelk">whelk</string>
+    <string name="shell_acorn">acorn</string>
+    <string name="shell_conch">conch</string>
+    <string name="shell_cup">coffee cup</string>
+    <string name="shell_bottlecap">bottle cap</string>
+    <string name="shell_pinecone">pine cone</string>
+    <string name="mood_asleep">asleep</string>
+    <string name="mood_asleep_trigger">night or Do Not Disturb</string>
+    <string name="mood_hiding">hiding</string>
+    <string name="mood_hiding_trigger">no network</string>
+    <string name="mood_hot">hot</string>
+    <string name="mood_hot_trigger">battery over 40 °C</string>
+    <string name="mood_tired">tired</string>
+    <string name="mood_tired_trigger">battery under 15%</string>
+    <string name="mood_eating">eating</string>
+    <string name="mood_eating_trigger">charging</string>
+    <string name="mood_idle">idle</string>
+    <string name="mood_idle_trigger">anything else</string>
+    <string name="mood_barnacles">barnacles</string>
+    <string name="mood_barnacles_trigger">7+ days of uptime</string>
+    <string name="loading">loading…</string>
+    <string name="notice_prefix_ok">ok</string>
+    <string name="crab_open_action">open the crab screen</string>
+    <string name="command_desc_crab">the crab and its moods</string>
+    <string name="command_desc_shortcuts">app shortcuts</string>
+    <string name="command_desc_reload">reread sheltty.toml</string>
+    <string name="command_desc_theme">switch palette</string>
+    <string name="command_desc_widgets">edit widgets</string>
+    <string name="command_desc_settings">settings</string>
+    <string name="command_desc_config">show sheltty.toml</string>
+    <string name="command_desc_about">version and licenses</string>
+    <string name="widget_tag_app">app widget</string>
+    <string name="widget_tag_unavailable">unavailable</string>
+    <string name="list_add_item">add an item</string>
+    <string name="open_button_glyph" translatable="false">↗</string>
+    <string name="widget_list_open_description">open list full screen</string>
+    <string name="widget_folder_open_description">open folder full screen</string>
+    <string name="folder_header_add_description">add or remove apps</string>
+    <string name="widget_rename_glyph" translatable="false">\uF040</string>
+    <string name="widget_rename_label">rename</string>
+    <string name="widget_name_label">widget name</string>
+    <string name="reorder_glyph" translatable="false">↕</string>
+    <string name="reorder_done_glyph" translatable="false">✓</string>
+    <string name="reorder_start">reorder items</string>
+    <string name="reorder_done">done reordering</string>
+    <string name="list_screen_title_empty">lists</string>
+    <string name="list_screen_empty">no list widgets yet · add one in :widgets</string>
+    <string name="list_screen_subtitle">Swipe sideways to switch between your lists.</string>
+    <string name="list_screen_subtitle_single">Add more list widgets in :widgets to swipe between them.</string>
+    <string name="folder_screen_title_empty">folders</string>
+    <string name="folder_screen_empty">no folder widgets yet · add one in :widgets</string>
+    <string name="folder_screen_subtitle">Swipe sideways to switch between your folders.</string>
+    <string name="folder_screen_subtitle_single">Add more folder widgets in :widgets to swipe between them.</string>
+    <string name="folder_items_picked">%1$d picked</string>
+    <string name="folder_items_filter_hint">filter items</string>
+    <string name="folder_items_filter_label">filter folder items</string>
+    <string name="list_header_open">%1$d open</string>
+    <string name="list_header_done">%1$d done</string>
+    <string name="list_empty">nothing on the list</string>
+    <string name="list_header_clear_done">clear %1$d</string>
+    <string name="check_row_unchecked_glyph" translatable="false">[ ]</string>
+    <string name="check_row_checked_glyph" translatable="false">[x]</string>
+    <string name="list_row_tick">mark done</string>
+    <string name="list_row_untick">mark not done</string>
+    <plurals name="total_and_unlocks_today">
+        <item quantity="one">today · %1$d unlock</item>
+        <item quantity="other">today · %1$d unlocks</item>
+    </plurals>
+    <string name="change_line_today_less">▼ %1$s less than this time yesterday</string>
+    <string name="change_line_today_more">▲ %1$s more than this time yesterday</string>
+    <string name="change_line_today_same">same as this time yesterday</string>
+    <string name="screen_time_today_none">no app time yet</string>
+    <string name="usage_bar_accesses" translatable="false">%1$d×</string>
+    <plurals name="usage_bar_accesses_description">
+        <item quantity="one">%d access</item>
+        <item quantity="other">%d accesses</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$dh %2$02dm</string>
+    <string name="duration_minutes">%1$dm</string>
+    <string name="widget_screen_time_open_description">open screen time full screen</string>
+    <string name="screen_time_title">screen time</string>
+    <string name="screen_time_subtitle">Screen time. Swipe sideways to see other days.</string>
+    <string name="screen_time_subtitle_single">Screen time. No earlier days to show yet.</string>
+    <string name="screen_time_today">today</string>
+    <string name="screen_time_yesterday">yesterday</string>
+    <plurals name="total_and_unlocks_day">
+        <item quantity="one">· %1$d unlock</item>
+        <item quantity="other">· %1$d unlocks</item>
+    </plurals>
+    <string name="change_line_day_less">▼ %1$s less than the day before</string>
+    <string name="change_line_day_more">▲ %1$s more than the day before</string>
+    <string name="change_line_day_same">same as the day before</string>
+    <string name="screen_time_day_none">no app time</string>
+    <string name="usage_access_prompt_button">allow usage access</string>
+    <string name="usage_access_prompt_hint">reads which apps you open and for how long · stays on this phone</string>
+    <string name="folder_empty">no items picked yet · tap + to choose</string>
+    <string name="widget_page_range">%1$d–%2$d / %3$d</string>
+    <string name="widget_page_single">%1$d / %2$d</string>
+    <string name="widget_page_top_glyph" translatable="false">↟</string>
+    <string name="widget_page_bottom_glyph" translatable="false">↡</string>
+    <string name="widget_page_top">jump to top</string>
+    <string name="widget_page_up">previous items</string>
+    <string name="widget_page_down">next items</string>
+    <string name="widget_page_bottom">jump to bottom</string>
+    <string name="widget_app_bind">bind</string>
+    <string name="widget_app_bind_hint">not linked on this device; bind it to show it</string>
+    <string name="widget_app_uninstalled">its app is not installed</string>
+    <string name="widget_app_uninstalled_hint">remove this widget, or install the app again</string>
+    <string name="widget_app_unavailable">its widget could not be loaded</string>
+    <string name="widget_app_unavailable_hint">check that the app still offers it</string>
+    <string name="widget_app_remove">remove</string>
+    <string name="widget_app_description">%1$s, app widget</string>
+    <string name="widget_add_saved">added widget</string>
+    <string name="widget_add_failed">could not add widget: %1$s</string>
+    <string name="widget_reconfigure_failed">could not open the widget\'s setup</string>
+    <string name="settings_open_failed">could not open settings</string>
+    <string name="picker_open_failed">could not open file picker</string>
+
+    <string name="could_not_open">could not open %1$s</string>
+    <string name="could_not_read">could not read %1$s</string>
+    <string name="pinned">pinned: %1$s</string>
+    <string name="shortcut_enabled">enabled: %1$s</string>
+    <string name="theme_changed">theme: %1$s</string>
+    <string name="theme_unknown">unknown theme: %1$s</string>
+    <string name="unknown_command">unknown command: :%1$s</string>
+    <string name="added_to_list">added to %1$s</string>
+    <string name="list_read_failed">could not read list</string>
+    <string name="list_write_failed">could not write list</string>
+    <string name="config_exported">exported sheltty.toml</string>
+    <string name="config_imported">imported sheltty.toml</string>
+    <string name="config_reloaded">reloaded sheltty.toml</string>
+    <string name="widget_add_no_id">no widget id</string>
+    <string name="widget_name_stats">system info</string>
+    <string name="widget_name_list">list</string>
+    <string name="widget_name_folder">folder</string>
+    <string name="status_network_wifi">wifi</string>
+    <string name="status_network_mobile">mobile data</string>
+    <string name="status_network_ethernet">ethernet</string>
+    <string name="status_network_offline">offline</string>
+    <string name="status_battery">bat %1$s%%</string>
+    <string name="status_battery_charging">bat %1$s%% chg</string>
+
+    <string name="screen_done">done</string>
+    <string name="screen_done_action">go back home</string>
+    <string name="screen_back_action">go back</string>
+    <string name="screen_cancel">cancel</string>
+    <string name="screen_back_to_list">back to the list</string>
+
+    <string name="widgets_title" translatable="false">:widgets</string>
+    <string name="widgets_title_add" translatable="false">:widgets › add widget</string>
+    <plurals name="edit_subtitle">
+        <item quantity="one">%d widget on home · kept in sheltty.toml</item>
+        <item quantity="other">%d widgets on home · kept in sheltty.toml</item>
+    </plurals>
+    <string name="edit_order_label">on home · top to bottom</string>
+    <string name="edit_selected">selected</string>
+    <string name="edit_select_action">show options</string>
+    <plurals name="edit_summary_stats_lines">
+        <item quantity="one">%d stat line</item>
+        <item quantity="other">%d stat lines</item>
+    </plurals>
+    <string name="edit_summary_rows">%1$d rows</string>
+    <plurals name="item_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="move_up_glyph" translatable="false">↑</string>
+    <string name="move_down_glyph" translatable="false">↓</string>
+    <string name="remove_glyph" translatable="false">×</string>
+    <string name="move_up_description">move %1$s up</string>
+    <string name="move_down_description">move %1$s down</string>
+    <string name="remove_description">remove %1$s</string>
+    <string name="edit_drawn_by">drawn by</string>
+    <string name="edit_title_label">title</string>
+    <string name="edit_rows_label">rows</string>
+    <string name="edit_minus_glyph" translatable="false">-</string>
+    <string name="plus_glyph" translatable="false">+</string>
+    <string name="edit_fewer">fewer %1$s</string>
+    <string name="edit_more">more %1$s</string>
+    <string name="edit_reconfigure">reconfigure</string>
+    <string name="edit_stats_lines_label">stats lines</string>
+    <string name="add_button">+ add</string>
+    <string name="edit_add_action">add a widget</string>
+
+    <plurals name="picker_subtitle">
+        <item quantity="one">%d app widget on this phone</item>
+        <item quantity="other">%d app widgets on this phone</item>
+    </plurals>
+    <string name="picker_search_hint">search by app or widget</string>
+    <string name="picker_search_label">search widgets</string>
+    <string name="search_field_glyph" translatable="false">&gt;</string>
+    <string name="picker_builtin_header">built in</string>
+    <string name="picker_builtin_stats">built in · system stats &amp; crab · can add multiple</string>
+    <string name="picker_builtin_free">built in · own list · can add multiple</string>
+    <string name="picker_builtin_usage">built in · needs usage access</string>
+    <string name="picker_builtin_folder">built in · apps &amp; shortcuts · can add multiple</string>
+    <string name="group_count" translatable="false">" · %1$d"</string>
+    <string name="picker_loading" translatable="false">…</string>
+    <string name="picker_size">%1$d × %2$d</string>
+    <string name="picker_resizable">resizable</string>
+    <string name="picker_has_setup">has setup</string>
+    <string name="no_matches">nothing matches</string>
+    <string name="picker_add_description">add %1$s</string>
+    <string name="picker_preview_description">preview of %1$s</string>
+    <string name="picker_note">Previews come from each app. Android asks once per app before its widgets can show here, and you can allow it for good.</string>
+
+    <string name="config_title" translatable="false">:config</string>
+    <plurals name="config_applied">
+        <item quantity="one">✓ applied · sheltty.toml · %d line</item>
+        <item quantity="other">✓ applied · sheltty.toml · %d lines</item>
+    </plurals>
+    <plurals name="config_not_applied">
+        <item quantity="one">%d line, not applied yet</item>
+        <item quantity="other">%d lines, not applied yet</item>
+    </plurals>
+    <string name="config_reading">reading the file…</string>
+    <string name="config_done_apply_action">apply this config and go home</string>
+    <string name="config_error_at">! line %1$d: %2$s</string>
+    <string name="error_line">! %1$s</string>
+    <plurals name="config_unknown">
+        <item quantity="one">%1$d unknown key kept: %2$s</item>
+        <item quantity="other">%1$d unknown keys kept: %2$s</item>
+    </plurals>
+    <string name="config_unknown_item">%1$s (line %2$d)</string>
+    <string name="config_mark_unknown" translatable="false">?</string>
+    <string name="config_mark_error" translatable="false">!</string>
+    <string name="config_line_unknown">line %1$d, unknown key kept</string>
+    <string name="config_line_error">line %1$d, error</string>
+    <string name="config_file_description">sheltty.toml, read only</string>
+    <string name="config_export">export</string>
+    <string name="config_import">import</string>
+    <string name="config_loss_title">import this config?</string>
+    <plurals name="config_loss_list">
+        <item quantity="one">! %1$s: %2$d item will be deleted</item>
+        <item quantity="other">! %1$s: %2$d items will be deleted</item>
+    </plurals>
+    <plurals name="config_loss_app_widgets">
+        <item quantity="one">! %d app widget loses its setup</item>
+        <item quantity="other">! %d app widgets lose their setup</item>
+    </plurals>
+    <string name="config_loss_final">this can\'t be undone</string>
+
+    <string name="settings_title" translatable="false">:settings</string>
+    <string name="settings_subtitle">Written to sheltty.toml. Your comments stay.</string>
+    <string name="settings_section_status">status bar</string>
+    <string name="settings_section_hidden">hidden apps</string>
+    <string name="settings_section_links">system</string>
+    <string name="settings_keep_bar">keep system bar</string>
+    <string name="settings_on">on</string>
+    <string name="settings_off">off</string>
+    <string name="settings_hidden_none">no hidden apps</string>
+    <string name="settings_unhide">unhide</string>
+    <string name="settings_unhide_description">unhide %1$s</string>
+    <string name="settings_link_usage">usage access</string>
+    <string name="settings_link_display">display, for the blue-light filter</string>
+    <string name="settings_link_home">default home app</string>
+    <string name="open_glyph" translatable="false">›</string>
+    <string name="settings_link_description">open %1$s settings</string>
+
+    <string name="settings_section_about">about</string>
+    <string name="settings_link_about">about sheltty</string>
+
+    <string name="about_title" translatable="false">:about</string>
+    <string name="privacy_title" translatable="false">:privacy</string>
+    <string name="about_document_title" translatable="false">:about › %1$s</string>
+    <string name="about_version">version</string>
+    <string name="about_license">license</string>
+    <string name="about_license_id" translatable="false">Apache-2.0</string>
+    <string name="about_source">source code</string>
+    <string name="about_privacy">privacy policy</string>
+    <string name="about_section_licenses">licenses</string>
+    <string name="about_rust">rust libraries</string>
+    <string name="about_android">android libraries</string>
+    <string name="about_themes">themes</string>
+    <string name="about_font">font and icons</string>
+    <string name="about_source_failed">could not open the link</string>
+
+    <string name="theme_title" translatable="false">:theme</string>
+    <string name="theme_subtitle">All dark, all warm. Applies at once to the launcher and to widgets that use system colors.</string>
+    <string name="active_marker" translatable="false">*</string>
+    <string name="theme_inactive_marker" translatable="false">" "</string>
+    <string name="theme_flavor_gruvbox">default</string>
+    <string name="theme_flavor_everforest">forest</string>
+    <string name="theme_flavor_kanagawa">ink</string>
+    <string name="theme_flavor_espresso">coffee</string>
+    <string name="theme_flavor_matte_black">amber</string>
+    <string name="theme_flavor_rose_pine">rose</string>
+    <string name="theme_flavor_bundled">bundled</string>
+
+</resources>

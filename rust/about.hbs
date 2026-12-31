@@ -1,0 +1,31 @@
+Rust crates in Sheltty
+
+The MPL-2.0 crates (nucleo-matcher and uniffi*) are used unmodified. Their source
+code is available at the links listed with them below (MPL-2.0 section 3.2).
+
+The Rust standard library is linked in too. It is licensed under MIT OR
+Apache-2.0, copyright The Rust Project Developers.
+
+Crates
+======
+
+{{#each crates}}
+{{{package.name}}} {{{package.version}}}
+  License: {{{license}}}
+  https://crates.io/crates/{{{package.name}}}/{{{package.version}}}
+{{/each}}
+
+License texts
+=============
+{{#each licenses}}
+
+--------------------------------------------------------------------------------
+{{{name}}} ({{{id}}})
+
+Used by:
+{{#each used_by}}
+  {{{crate.name}}} {{{crate.version}}}
+{{/each}}
+
+{{{text}}}
+{{/each}}

@@ -1,0 +1,10 @@
+mod command_service_test;
+mod config_edit_service_test;
+mod config_highlight_service_test;
+mod config_service_test;
+mod crab_sprite_service_test;
+mod crab_state_service_test;
+mod list_service_test;
+mod search_service_test;
+mod stats_service_test;
+mod theme_service_test;

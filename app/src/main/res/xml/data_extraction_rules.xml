@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Which apps were opened, and when, stays out of cloud backup. -->
+        <exclude domain="file" path="datastore/launch_history.preferences_pb" />
+    </cloud-backup>
+</data-extraction-rules>

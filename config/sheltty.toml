@@ -1,0 +1,12 @@
+# sheltty.toml: the whole home screen is set here.
+
+# Keep Android's own status bar on screen.
+[status_bar]
+keep_system_bar = false
+
+# The palette.
+[theme]
+name = "gruvbox"
+
+[[widget]]
+type = "stats"

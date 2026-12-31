@@ -1,0 +1,23 @@
+# Gruvbox Material (dark, medium) by sainnhe, https://github.com/sainnhe/gruvbox-material
+name = "gruvbox"
+
+[colors]
+background = "#282828"
+surface    = "#1d2021"
+foreground = "#d4be98"
+muted      = "#b2a38d"   # secondary text, 4.5:1 or more
+dim        = "#5a524c"   # borders and shading only
+border     = "#45403d"
+accent     = "#d8a657"
+accent2    = "#89b482"
+selection  = "#3c3836"
+good       = "#a9b665"
+warning    = "#e78a4e"
+critical   = "#ea6962"
+
+[style]
+font_size   = 14
+border_dp   = 1
+corner_dp   = 0
+gap_dp      = 8
+shell       = "whelk"

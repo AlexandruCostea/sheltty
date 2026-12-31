@@ -1,0 +1,16 @@
+[package]
+name = "sheltty-core"
+edition.workspace = true
+version.workspace = true
+publish = false
+autotests = false
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+nucleo-matcher = "0.3.1"
+thiserror = "2.0.21"
+toml = "1.2.3"
+toml_edit = "0.25.22"
+uniffi = "0.33.0"

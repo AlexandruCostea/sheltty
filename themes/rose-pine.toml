@@ -1,0 +1,26 @@
+# Rose Pine by the Rose Pine authors, https://github.com/rose-pine/neovim (warmed by hand)
+name = "rose-pine"
+
+[colors]
+background = "#1f1a1d"
+surface    = "#181416"
+foreground = "#d9c8c6"
+muted      = "#a8999a"
+dim        = "#5c5256"
+border     = "#3a3135"
+accent     = "#ebbcba"
+accent2    = "#95b1ac"
+selection  = "#2d262a"
+good       = "#a9b665"
+warning    = "#f6c177"
+critical   = "#eb6f92"
+
+[style]
+font_size   = 14
+border_dp   = 1
+corner_dp   = 0
+gap_dp      = 8
+shell       = "pinecone"
+
+[crab]
+s = "warning"

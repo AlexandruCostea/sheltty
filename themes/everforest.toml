@@ -1,0 +1,23 @@
+# Everforest (dark, medium) by sainnhe, https://github.com/sainnhe/everforest
+name = "everforest"
+
+[colors]
+background = "#2d353b"
+surface    = "#232a2e"
+foreground = "#d3c6aa"
+muted      = "#a3afa6"
+dim        = "#5a6560"
+border     = "#475258"
+accent     = "#dbbc7f"
+accent2    = "#83c092"
+selection  = "#343f44"
+good       = "#a7c080"
+warning    = "#e69875"
+critical   = "#e67e80"
+
+[style]
+font_size   = 14
+border_dp   = 1
+corner_dp   = 0
+gap_dp      = 8
+shell       = "acorn"

@@ -1,0 +1,27 @@
+# Espresso: an original coffee palette for Sheltty, no upstream source
+name = "espresso"
+
+[colors]
+background = "#2a211c"
+surface    = "#201814"
+foreground = "#e3d3bd"
+muted      = "#b09a85"
+dim        = "#6a574a"
+border     = "#4a3b32"
+accent     = "#d99a5b"
+accent2    = "#c7b08a"
+selection  = "#3b2e26"
+good       = "#a3b36b"
+warning    = "#e8a33d"
+critical   = "#d9695f"
+
+[style]
+font_size   = 14
+border_dp   = 1
+corner_dp   = 0
+gap_dp      = 8
+shell       = "cup"
+
+[crab]
+s = "foreground"
+h = "muted"

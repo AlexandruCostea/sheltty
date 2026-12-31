@@ -1,0 +1,23 @@
+# Kanagawa Dragon by rebelot, https://github.com/rebelot/kanagawa.nvim
+name = "kanagawa-dragon"
+
+[colors]
+background = "#181616"
+surface    = "#12120f"
+foreground = "#cbc4a6"
+muted      = "#a6a69c"
+dim        = "#625e5a"
+border     = "#393836"
+accent     = "#c4b28a"
+accent2    = "#8ea4a2"
+selection  = "#282727"
+good       = "#87a987"
+warning    = "#dca561"
+critical   = "#c4746e"
+
+[style]
+font_size   = 14
+border_dp   = 1
+corner_dp   = 0
+gap_dp      = 8
+shell       = "conch"

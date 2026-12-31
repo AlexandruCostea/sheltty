@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["sheltty-core", "uniffi-bindgen"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+
+# Small, and the same bytes on every build machine. panic stays "unwind": UniFFI catches panics.
+[profile.release]
+codegen-units = 1
+lto = true
+strip = "symbols"
